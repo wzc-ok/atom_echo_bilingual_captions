@@ -1,0 +1,90 @@
+# One English word or phrase per line. Include the inflections to mask.
+arse
+arsehole
+arseholes
+ass
+asses
+asshole
+assholes
+asshat
+asshats
+bastard
+bastards
+bitch
+bitches
+bitching
+bitchy
+son of a bitch
+sons of bitches
+bollocks
+bullshits
+bullshit
+bull shit
+bullshitting
+cocksucker
+cocksuckers
+cock
+cocks
+crap
+crappy
+cunt
+cunts
+damn
+damned
+dammit
+damnit
+goddamn
+goddamned
+god damn
+god damned
+dick
+dicks
+dickhead
+dickheads
+douchebag
+douchebags
+dumbass
+dumbasses
+fuck
+fucks
+fucked
+fucker
+fuckers
+fucking
+fuckin
+fuckup
+fuckups
+motherfuck
+motherfucker
+motherfuckers
+motherfucking
+mother fucker
+mother fuckers
+mother fucking
+hell
+horseshit
+jackass
+jackasses
+piss
+pissed
+pisses
+pissing
+prick
+pricks
+pussy
+pussies
+shit
+shits
+shite
+shithead
+shitheads
+shitting
+shitty
+slut
+sluts
+twat
+twats
+wanker
+wankers
+whore
+whores

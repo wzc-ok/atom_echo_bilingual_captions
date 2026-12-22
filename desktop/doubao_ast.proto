@@ -1,0 +1,61 @@
+// Subtitle-only subset of the public Doubao AST v2 wire schema.
+// Field numbers follow the protos.tar.gz attached to the vendor's API guide.
+syntax = "proto3";
+package atom.doubao;
+
+message RequestMeta { string session_id = 6; }
+message ResponseMeta {
+  string session_id = 1;
+  int32 status_code = 3;
+  string message = 4;
+}
+message Audio {
+  string format = 4;
+  string codec = 5;
+  int32 rate = 7;
+  int32 bits = 8;
+  int32 channel = 9;
+  bytes binary_data = 14;
+}
+message Corpus {
+  repeated string hot_words_list = 9;
+  map<string,string> glossary_list = 10;
+}
+message Options {
+  string mode = 1;
+  string source_language = 2;
+  string target_language = 3;
+  bool enable_source_language_detect = 6;
+  Corpus corpus = 100;
+}
+enum Event {
+  UNSPECIFIED = 0;
+  CONNECTION_FAILED = 51;
+  START = 100;
+  FINISH = 102;
+  STARTED = 150;
+  CANCELED = 151;
+  FINISHED = 152;
+  FAILED = 153;
+  AUDIO = 200;
+  SOURCE_START = 650;
+  SOURCE_TEXT = 651;
+  SOURCE_END = 652;
+  TARGET_START = 653;
+  TARGET_TEXT = 654;
+  TARGET_END = 655;
+}
+message TranslateRequest {
+  RequestMeta request_meta = 1;
+  Event event = 2;
+  Audio source_audio = 4;
+  Options request = 6;
+}
+message TranslateResponse {
+  ResponseMeta response_meta = 1;
+  Event event = 2;
+  string text = 4;
+  int32 start_time = 5;
+  int32 end_time = 6;
+  string detected_language = 10;
+}
