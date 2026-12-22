@@ -1,4 +1,4 @@
-﻿# Third-party notices and release review
+# Third-party notices and release review
 
 This file records the external components referenced by the ATOM Translate source snapshot. It does not replace the license text supplied by each upstream project. Before a public release, review the exact version, license, attribution, and redistribution terms for every component and add the applicable license texts to the release materials.
 
