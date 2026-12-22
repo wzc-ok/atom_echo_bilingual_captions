@@ -1,5 +1,7 @@
 # ATOM ECHO 中英双语实时字幕
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 ATOM Translate 是一个 Windows 桌面字幕程序和 ATOM ECHO 固件项目。它通过蓝牙 SPP 接收 M5Stack ATOM ECHO 发送的 16 kHz 单声道 PCM 音频，在电脑上完成语音识别和翻译，并在控制窗口与置顶字幕窗口中显示结果。
 
 程序支持中文翻译成英文、英文翻译成中文，控制界面和字幕窗口支持中文与英文切换，同时支持本地处理、云端处理和本地加云端混合处理。开发时也可以使用 WAV 回放，不连接硬件即可测试桌面处理流程。
@@ -10,7 +12,7 @@ ATOM Translate 是一个 Windows 桌面字幕程序和 ATOM ECHO 固件项目。
 
 本源码快照不包含模型权重、Python 运行时、便携 ZIP、设备备份或生成的固件产物。`scripts/prepare_models.py` 会下载固定版本的模型文件并校验 SHA-256。
 
-英文说明请查看 [README.md](README.md)。第三方来源和许可证审核记录请查看 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+第三方来源和许可证审核记录请查看 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 硬件和软件要求
 

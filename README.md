@@ -1,5 +1,7 @@
 # ATOM ECHO Bilingual Captions
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 ATOM Translate is a Windows desktop application and ATOM ECHO firmware project for real-time speech captions. It receives 16 kHz mono PCM audio from an M5Stack ATOM ECHO over Bluetooth SPP, performs speech recognition and translation, and displays captions in a desktop window and an always-on-top overlay.
 
 The application supports Chinese-to-English and English-to-Chinese translation, Chinese and English user-interface text, local processing, cloud processing, and a hybrid local-plus-cloud mode. A WAV replay path is available for development without connected hardware.
@@ -9,11 +11,6 @@ The application supports Chinese-to-English and English-to-Chinese translation, 
 The desktop and firmware code in this repository are custom application code. The hardware target follows the [M5Stack ATOM ECHO project](https://github.com/m5stack/ATOM-ECHO). The implementation also uses FunASR, sherpa-onnx, CTranslate2, OPUS-MT models, PySide6, pyserial, ESP-IDF, and PlatformIO. Their terms remain separate from the project license.
 
 This source snapshot does not contain model weights, a Python runtime, a portable ZIP, device backups, or generated firmware output. `scripts/prepare_models.py` downloads pinned model files and verifies their SHA-256 digests.
-
-## Documentation
-
-- Chinese documentation path  [README.zh-CN.md](README.zh-CN.md)
-- Third-party source and license review notes  [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
 ## Hardware and software
 
