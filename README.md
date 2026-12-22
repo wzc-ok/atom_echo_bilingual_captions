@@ -10,7 +10,10 @@ The desktop and firmware code in this repository are custom application code. Th
 
 This source snapshot does not contain model weights, a Python runtime, a portable ZIP, device backups, or generated firmware output. `scripts/prepare_models.py` downloads pinned model files and verifies their SHA-256 digests.
 
-Chinese documentation is available in [README.zh-CN.md](README.zh-CN.md). Third-party source and license review notes are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+## Documentation
+
+- Chinese documentation path  [README.zh-CN.md](README.zh-CN.md)
+- Third-party source and license review notes  [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 
 ## Hardware and software
 
@@ -98,4 +101,5 @@ The custom application and firmware code in this repository are released under t
 - Run the tests and a clean model preparation check.
 - Confirm that no credentials, local paths, build outputs, or device backups are staged.
 - Build and test the firmware on the target hardware when available.
+
 
