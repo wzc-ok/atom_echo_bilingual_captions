@@ -101,6 +101,3 @@ The custom application and firmware code in this repository are released under t
 - Run the tests and a clean model preparation check.
 - Confirm that no credentials, local paths, build outputs, or device backups are staged.
 - Build and test the firmware on the target hardware when available.
-
-
-

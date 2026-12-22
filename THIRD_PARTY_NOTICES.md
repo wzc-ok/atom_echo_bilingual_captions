@@ -35,4 +35,3 @@ The firmware in this repository is a custom application for the ATOM ECHO audio 
 ## Project license
 
 The custom application and firmware code in this repository use the MIT License in the root `LICENSE` file. That license does not cover third-party dependencies, model weights, vendor protocols, or catalog data.
-
