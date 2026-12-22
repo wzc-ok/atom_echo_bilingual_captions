@@ -1,4 +1,4 @@
-﻿# ATOM Translate
+﻿# ATOM ECHO Bilingual Captions
 
 ATOM Translate is a Windows desktop application and ATOM ECHO firmware project for real-time speech captions. It receives 16 kHz mono PCM audio from an M5Stack ATOM ECHO over Bluetooth SPP, performs speech recognition and translation, and displays captions in a desktop window and an always-on-top overlay.
 
@@ -101,5 +101,6 @@ The custom application and firmware code in this repository are released under t
 - Run the tests and a clean model preparation check.
 - Confirm that no credentials, local paths, build outputs, or device backups are staged.
 - Build and test the firmware on the target hardware when available.
+
 
 
